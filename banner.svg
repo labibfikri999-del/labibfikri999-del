@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img" aria-label="Labib Fikri — Web developer">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0d1826"/><stop offset="1" stop-color="#142e3a"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#9af3dc" stroke-opacity=".13"/></pattern>
+  <clipPath id="frame"><rect width="960" height="286" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="960" height="286" fill="url(#bg)"/>
+  <rect x="575" width="385" height="286" fill="url(#grid)"/>
+  <circle cx="776" cy="143" r="114" fill="#0d1826" stroke="#9af3dc" stroke-opacity=".22"/>
+  <circle cx="776" cy="143" r="96" fill="none" stroke="#9af3dc" stroke-opacity=".33" stroke-dasharray="2 6"/>
+  <path d="M734 120l-26 23 26 23m84-46l26 23-26 23m-31-63l-22 80" fill="none" stroke="#80efce" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M49 220h76" stroke="#80efce" stroke-width="3"/>
+  <text x="48" y="68" font-family="monospace" font-weight="700" font-size="19" letter-spacing="2" fill="#80efce">@labibfikri999-del</text>
+  <text x="44" y="150" font-family="system-ui, sans-serif" font-weight="800" font-size="76" fill="#f4fbfc">Labib Fikri</text>
+  <text x="49" y="190" font-family="system-ui, sans-serif" font-size="24" fill="#b4ced3">Laravel · Next.js · TypeScript</text>
+</g>
+</svg>
